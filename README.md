@@ -1,78 +1,36 @@
-# Ideas for the future
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Visual Enhancements
+## Getting Started
 
-### Animations
+First, run the development server:
 
-> #### Scroll animation
->
-> - [ ] Fade-in, Slide-up effects as sections come into view <br>
->       _Framer Motion_ or _CSS animations_
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-> #### Hover effects
->
-> - [ ] Cards should have subtle scale / shadow effects when hovered
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-> #### Typing effect
->
-> - [x] The hero should get a typewriter effect for the "I am Malte Esch" text
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-> #### Smooth scroll
->
-> - [x] A smoth scroll effect for the navigation. Currently it just snaps into place
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
----
+## Learn More
 
-### About Section Improvements
+To learn more about Next.js, take a look at the following resources:
 
-> - [ ] Include a "Download CV" button
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
----
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-### Hero Section enhancements
+## Deploy on Vercel
 
-> - [x] Typewriter effect as said before
-> - [ ] Subtle parallax effect on the background
-> - [ ] Animated floating elements or particles
-> - [ ] Scroll indicator (e.g. animated arrow pointing down)
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
----
-
-### Project Cards
-
-> - [ ] Add tags to the cards
-> - [ ] As said before, subtle hover effects
-> - [ ] Featured badge for key projects
-> - [ ] A link to the project directly on the cards
-
----
-
-### Skills section
-
-> New section dedicated for skills (maybe stars to show how good I am in them)
-
-## Structural improvements
-
-### Navbar
-
-> - [ ] Scroll progress indicator
-> - [ ] Navbar should be transparent on hero, solid on scroll
-> - [ ] Active state highlighting for current section
-
----
-
-### Contact Section
-
-> - [ ] Dedicated contact section (maybe as a link in the footer)
-> - [ ] Dedicated contact information there (maybe contact formular)
-> - [ ] Email Address should have copy-to-clipboard functionality
-
----
-
-### Quick and easy stuff
-
-> - [ ] Glassmorphism effect on cards
-> - [ ] Gradient texts for headings
-> - [ ] Cutstom cursor (maybe pixel art)
-> - [ ] Loading animation for initial page load
-> - [ ] Dark / Light mode toggle in navbar
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
