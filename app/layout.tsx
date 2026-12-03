@@ -13,14 +13,26 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Malte Esch",
+  metadataBase: new URL("https://malte-esch.de"),
+  title: {
+    default: "Malte Esch",
+    template: "%s - Malte Esch",
+  },
   description: "Dual Study Student @ SAP",
+  openGraph: {
+    title: "Malte Esch",
+    description: "Dual Study Student @ SAP",
+    url: "https://malte-esch.de",
+    siteName: "Malte Esch",
+    locale: "de_DE",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
+      lang="de"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
