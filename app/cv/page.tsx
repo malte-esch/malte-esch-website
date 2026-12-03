@@ -4,7 +4,7 @@ import { ArrowLeft, Download } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "CV",
-  description: "Lebenslauf von Malte Esch",
+  description: "Résumé of Malte Esch",
 };
 
 export default function CVPage() {
@@ -41,14 +41,14 @@ export default function CVPage() {
           className="flex-1 w-full min-h-[80vh]"
         >
           <div className="flex flex-col items-center justify-center gap-3 p-8 text-center text-sm text-zinc-600 dark:text-zinc-400">
-            <p>Die PDF-Vorschau wird von deinem Browser nicht unterstützt.</p>
+            <p>PDF preview is not supported by your browser.</p>
             <a
               href="/cv.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="underline text-zinc-900 dark:text-zinc-100"
             >
-              Lebenslauf direkt öffnen (PDF)
+              Open résumé directly (PDF)
             </a>
           </div>
         </object>

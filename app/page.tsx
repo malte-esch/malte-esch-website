@@ -27,25 +27,25 @@ const links: LinkItem[] = [
     label: "Mail",
     href: "mailto:mail@malte-esch.de",
     icon: Mail,
-    description: "Schreib mir",
+    description: "Get in touch",
   },
   {
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/malte-esch/",
     icon: LinkedInIcon,
-    description: "Vernetz dich",
+    description: "Connect",
   },
   {
     label: "GitHub",
     href: "https://github.com/malte-esch",
     icon: GitHubIcon,
-    description: "Meine Projekte",
+    description: "Projects",
   },
   {
     label: "CV",
     href: "/cv",
     icon: FileText,
-    description: "Lebenslauf",
+    description: "Résumé",
   },
 ];
 
@@ -54,13 +54,13 @@ const projects: LinkItem[] = [
     label: "Zentime",
     href: "https://github.com/malte-esch/zentime",
     icon: Clock,
-    description: "Flutter Time-Tracker",
+    description: "Flutter time tracker",
   },
   {
     label: "birgit-esch.de",
     href: "https://birgit-esch.de",
     icon: Globe,
-    description: "Website meiner Mum",
+    description: "Personal website",
   },
 ];
 
@@ -116,7 +116,7 @@ function LinkRow({ label, href, icon: Icon, description }: LinkItem) {
 
 export default function Home() {
   return (
-    <div className="min-h-dvh flex items-center justify-center px-6 py-12">
+    <div className="min-h-dvh flex flex-col items-center justify-center px-6 py-12">
       <main className="w-full max-w-sm space-y-10">
         {/* Profil */}
         <header className="space-y-4">
@@ -136,8 +136,8 @@ export default function Home() {
           </div>
         </header>
 
-        {/* Kontakt & Profile */}
-        <nav aria-label="Kontakt und Profile">
+        {/* Contact & Profiles */}
+        <nav aria-label="Contact and profiles">
           <ul className="space-y-3">
             {links.map((link) => (
               <li key={link.label}>
@@ -147,13 +147,13 @@ export default function Home() {
           </ul>
         </nav>
 
-        {/* Projekte */}
+        {/* Projects */}
         <section aria-labelledby="projects-heading" className="space-y-2">
           <h2
             id="projects-heading"
             className="text-xs font-medium text-zinc-400 dark:text-zinc-500 uppercase tracking-wider px-1"
           >
-            Projekte
+            Projects
           </h2>
           <ul className="space-y-3">
             {projects.map((project) => (
@@ -164,6 +164,14 @@ export default function Home() {
           </ul>
         </section>
       </main>
+      <footer className="mt-10 text-center">
+        <Link
+          href="/impressum"
+          className="text-xs text-zinc-400 dark:text-zinc-600 hover:text-zinc-600 dark:hover:text-zinc-400 transition-colors duration-150"
+        >
+          Impressum
+        </Link>
+      </footer>
     </div>
   );
 }
