@@ -1,0 +1,36 @@
+name: Deploy Website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: "npm"
+
+      - name: Install Typst
+        uses: typst-community/setup-typst@v4
+
+      - name: Compile CV
+        run: |
+          typst compile cv/cv.typ public/cv.pdf
+          typst compile cv/cv.typ public/cv.svg
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      # Vercel / Netlify etc. würde hier ihre eigene Deploy-Action haben.
+      # Falls du Vercel nutzt, kannst du diesen Job durch die offizielle
+      # Vercel Action ersetzen — der Push auf main reicht dann allein.

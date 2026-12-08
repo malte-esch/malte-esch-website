@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 import { ArrowLeft, Download } from "lucide-react";
 
@@ -20,7 +21,7 @@ export default function CVPage() {
             strokeWidth={1.75}
             aria-hidden="true"
           />
-          Zurück
+          Back
         </Link>
 
         <a
@@ -33,25 +34,15 @@ export default function CVPage() {
         </a>
       </header>
 
-      <main className="flex-1 flex flex-col w-full max-w-3xl rounded-xl overflow-hidden border border-zinc-200 dark:border-zinc-800">
-        <object
-          data="/cv.pdf"
-          type="application/pdf"
-          aria-label="Malte Esch - Lebenslauf"
-          className="flex-1 w-full min-h-[80vh]"
-        >
-          <div className="flex flex-col items-center justify-center gap-3 p-8 text-center text-sm text-zinc-600 dark:text-zinc-400">
-            <p>PDF preview is not supported by your browser.</p>
-            <a
-              href="/cv.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline text-zinc-900 dark:text-zinc-100"
-            >
-              Open résumé directly (PDF)
-            </a>
-          </div>
-        </object>
+      <main className="w-full max-w-3xl rounded-xl overflow-hidden border border-zinc-200 dark:border-zinc-800 bg-white">
+        <Image
+          src="/cv.svg"
+          alt="Malte Esch - Résumé"
+          width={794}
+          height={1123}
+          className="w-full h-auto"
+          priority
+        />
       </main>
     </div>
   );
